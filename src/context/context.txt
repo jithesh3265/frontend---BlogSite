@@ -1,0 +1,11 @@
+create a folder for context.
+
+create a jsx file for context.
+
+wrap app component inside the context component.
+
+create a context inside the component using createContext() and u can provide initial value.
+
+use children props to share data with the components. //children is a pre defined props used in context.
+
+inside any component where u need the data import the use hook. //useContext()
